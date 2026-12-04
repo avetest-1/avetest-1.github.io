@@ -1,0 +1,1 @@
+import{i as o}from"./BP7fa7mj.js";function s(s){for(const t in s)o(t,s[t])}export{s as t};

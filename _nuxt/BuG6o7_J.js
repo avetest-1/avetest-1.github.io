@@ -1,0 +1,1 @@
+import{v as e,x as r}from"./DfluJF0z.js";var a=r(()=>e("noReminderQuickBuy",!1)),i=r(()=>e("noReminderQuickSell",!1));export{i as n,a as t};
