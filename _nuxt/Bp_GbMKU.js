@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{B as s,J as t,K as o,X as n}from"./C8gzw2uc.js";import{X as a}from"./tv2tfzOe.js";import{r as e}from"./F0qy9uxs.js";s();var r=new Map;function c(s,c={}){const{cls:l,globalCls:m}=e[s],f=c.global&&m?[l,m]:[l];let i=!1;const g=s=>{if(i===s)return;i=s;const t=document.documentElement.classList;let o=!1;for(const n of f){const a=(r.get(n)||0)+(s?1:-1);r.set(n,a),t.contains(n)!==a>0&&(t.toggle(n,a>0),o=!0)}o&&a()};g(!0),o(()=>g(!0)),n(()=>g(!1)),t(()=>g(!1))}export{c as t};

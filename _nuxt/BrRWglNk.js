@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$ as t,B as a,Nt as e,Q as n,wt as s}from"./C8gzw2uc.js";function o(a=1e3){const s=e(Date.now());let o;return n(()=>{o=window.setInterval(()=>{s.value=Date.now()},a)}),t(()=>{o&&clearInterval(o)}),s}s(),a();export{o as t};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{ys as r}from"./tv2tfzOe.js";var t=1/0;function n(n){var o=function(n){return n?(n=r(n))===t||n===-1/0?17976931348623157e292*(n<0?-1:1):n==n?n:0:0===n?n:0}(n),a=o%1;return o==o?a?o-a:o:0}export{n as t};

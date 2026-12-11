@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as a}from"./B08DfkO1.js";import{B as t,E as s,P as r,at as e,tt as m,yt as o}from"./C8gzw2uc.js";t();var p=r({__name:"avePrimaryButton",setup:t=>(t,r)=>(m(),s(a,{class:"h-32px px-16px",type:"primary",round:""},{default:o(()=>[e(t.$slots,"default")]),_:3}))}),i=Object.assign(p,{__name:"AvePrimaryButton"});export{i as t};

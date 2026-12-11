@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t}from"./DAmSnAlN.js";import{f as e}from"./C_xQEt28.js";import{B as o,w as r}from"./C8gzw2uc.js";o();function i(){const o=t(),i=e(),a=r(()=>o.topbarVisible&&"perp-id"!==i.name),s=r(()=>a.value?32:0),p=r(()=>96+s.value);return{headerHeight:60,footerHeight:36,topbarVisible:a,topbarHeight:s,chromeHeight:p}}export{i as t};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{y as t}from"./xL4fL_ux.js";import{Nt as o,wt as e}from"./C8gzw2uc.js";import{t as r}from"./D0Xi0hGv.js";e();var s=t("callFeed",()=>{const t=r({prefix:"callFeed",defaultFixedWidth:438}),e=o(!1);return{...t,followDot:e,visible:t.visible}});export{s as t};

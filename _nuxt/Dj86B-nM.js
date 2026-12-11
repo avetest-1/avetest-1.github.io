@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{n as t}from"./BwMfHhOp.js";import{B as r,J as s,Nt as a,Q as o,w as e,wt as n}from"./C8gzw2uc.js";import{x as m}from"./tv2tfzOe.js";import{u}from"./Bh2TCDQg.js";function l(r){const{t:n}=t(),l=a(0);let c;const i=()=>Number(m(r(),!0))<60;return o(()=>{r()&&i()&&(c=u(()=>{l.value++,i()||(clearInterval(c),c=void 0)},5e3))}),s(()=>{c&&clearInterval(c)}),e(()=>{l.value;const t=r();return t?i()?n("justNow"):m(t):""})}n(),r();export{l as t};

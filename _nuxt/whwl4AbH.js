@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{B as t,E as s,P as a,at as e,tt as o,x as r}from"./C8gzw2uc.js";import{d,t as l,u as p}from"./CW6_3BM4.js";var i=p({to:{type:d([String,Object]),required:!0},disabled:Boolean});t();var m=l(a({__name:"teleport",props:i,setup:t=>(t,a)=>t.disabled?e(t.$slots,"default",{key:0}):(o(),s(r,{key:1,to:t.to},[e(t.$slots,"default")],8,["to"]))}));export{i as n,m as t};

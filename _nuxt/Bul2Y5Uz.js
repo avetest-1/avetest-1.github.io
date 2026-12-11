@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{B as t,Nt as o,w as e,wt as i}from"./C8gzw2uc.js";import{v as s}from"./0DWL0fJF.js";function a(t,i){const a=o(0);return s(t,t=>{const o=t[0];o&&(a.value=o.borderBoxSize?.[0]?.inlineSize??o.contentRect.width)}),e(()=>i()&&a.value?{width:`${a.value}px`}:void 0)}i(),t();export{a as t};

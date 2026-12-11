@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as r}from"./-VgDubQe.js";function s({address:s,chain:a}){return s&&a?r().getRemarkByAddress({address:s,chain:a}):""}function a({address:s,chain:a}){return s&&a?r().getRemarkColorByAddress({address:s,chain:a}):""}function e({address:r,chain:s}){return a({address:r,chain:s})||"var(--remark-color)"}export{a as n,e as r,s as t};

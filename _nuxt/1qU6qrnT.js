@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{ji as t}from"./tv2tfzOe.js";import{B as n,w as r}from"./C8gzw2uc.js";function o(n){const o=t();return r(()=>{if(!o.chainWalletMode)return"";const t=o.globalChains[0]||"",r=n();return t&&r.length&&!r.includes(t)?t:""})}n();export{o as t};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{It as e,wt as n}from"./C8gzw2uc.js";n();var o=e(null),t=[],l=!1;function s(){if(l)return;const e=t.shift();e&&(o.value=e)}function u(e){return new Promise(n=>{t.push({...e,resolve:n}),o.value||s()})}function a(e,n){const t=o.value;t&&t===e&&(o.value=null,l=!0,t.resolve(n),setTimeout(()=>{l=!1,s()},200))}function r(){const e=[o.value,...t.splice(0)].filter(Boolean);o.value=null,e.forEach(e=>e.resolve("abort"))}export{o as i,a as n,u as r,r as t};

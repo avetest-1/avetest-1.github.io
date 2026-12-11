@@ -1,0 +1,1 @@
+import{r}from"./B2xfSxKg.js";var a=r({default:()=>o}),o=new URL("ondo.C2hU0Rau.svg",import.meta.url).href;export{a as n,o as t};

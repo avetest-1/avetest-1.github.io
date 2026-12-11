@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as n}from"./fyriL-wa.js";import{Go as o,Jo as t,Rt as i}from"./tv2tfzOe.js";function r(r){const e=r&&function(t){const i=n().matchTag(String(t.type));return o().isDark?t.new_icon?.deep||i?.new_icon?.deep||t.icon:t.new_icon?.light||i?.new_icon?.light||t.icon_light||i?.icon_light||t.icon}(r);return e&&"unknown"!==e?`${t().token_logo_url}address_portrait/${e}`:i}export{r as t};

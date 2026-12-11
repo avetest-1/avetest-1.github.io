@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Vt as s}from"./C_xQEt28.js";var a=()=>(window?.__NUXT__?.config||window?.useNuxtApp?.().payload?.config).app,i=()=>a().baseURL,o=(...i)=>s(t(),a().buildAssetsDir,...i),t=(...i)=>{const o=a(),t=o.cdnURL||o.baseURL;return i.length?s(t,...i):t};globalThis.__buildAssetsURL=o,globalThis.__publicAssetsURL=t;export{o as n,t as r,i as t};

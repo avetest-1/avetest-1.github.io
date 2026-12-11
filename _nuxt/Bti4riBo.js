@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as a}from"./DZZCIy__.js";import{B as e,G as l}from"./C8gzw2uc.js";function o(){const e=a("media-change-dialog-visible",()=>!1),o=a("media-change-dialog-mounted",()=>!1),n=a("media-change-dialog-token",()=>""),i=a("media-change-dialog-counts",()=>null);return{dialogVisible:e,dialogMounted:o,tokenId:n,counts:i,open:async function(a,u){a&&(o.value&&n.value!==a&&(e.value=!1,o.value=!1,await l()),n.value=a,i.value=u?{...u}:null,o.value||(o.value=!0,await l()),e.value=!0)},onDialogClosed:function(){e.value=!1,o.value=!1}}}e();export{o as t};

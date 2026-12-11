@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{At as t,Ct as s,St as o,wt as r}from"./C8gzw2uc.js";function n(){const r=s();let n;return r&&t(()=>n?.stop()),t=>(n?.stop(),n=r?r.run(()=>o()):o(!0),n.run(t))}r();export{n as t};

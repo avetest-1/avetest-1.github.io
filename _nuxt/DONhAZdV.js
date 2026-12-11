@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{B as e,w as t}from"./C8gzw2uc.js";import{C as a,h as i}from"./0DWL0fJF.js";e();var o={small:{height:"20px",fontSize:"12px"},normal:{height:"24px",fontSize:"12px"},large:{height:"28px",fontSize:"12px"},huge:{height:"32px",fontSize:"12px"}},r="normal",h=a(()=>{const e=i("dialogSearchQuickBuySize",r),a=i("dialogSearchShortcutKey","/"),h=t(()=>o[e.value]||o.normal);return{quickBuySize:e,shortcutKey:a,quickBuyStyle:h,reset:function(){e.value=r,a.value="/"}}});export{h as n,o as t};

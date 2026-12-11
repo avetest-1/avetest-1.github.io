@@ -1,0 +1,1 @@
+var e=new URL("tax_to_otcdesks.CxosC3ex.svg",import.meta.url).href;export{e as default};

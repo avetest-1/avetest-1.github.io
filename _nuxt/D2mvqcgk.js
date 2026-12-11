@@ -1,0 +1,1 @@
+import{r}from"./B2xfSxKg.js";var a=r({default:()=>t}),t=new URL("bstock.CPVa0jdf.svg",import.meta.url).href;export{a as n,t};

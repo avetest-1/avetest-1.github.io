@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{B as t,F as e,w as s}from"./C8gzw2uc.js";import{W as r,f as a}from"./CW6_3BM4.js";t();var n=["class","style"],u=/^on[A-Z]/,l=(t={})=>{const{excludeListeners:l=!1,excludeKeys:o}=t,c=s(()=>((null==o?void 0:o.value)||[]).concat(n)),i=e();return i?s(()=>{var t;return r(Object.entries(null==(t=i.proxy)?void 0:t.$attrs).filter(([t])=>!(c.value.includes(t)||l&&u.test(t))))}):(a("use-attrs","getCurrentInstance() returned null. useAttrs() must be called at the top of a setup function"),s(()=>({})))};export{l as t};

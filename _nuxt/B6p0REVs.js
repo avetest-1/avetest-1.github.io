@@ -1,0 +1,1 @@
+var r=new URL("pump.Cdkh4jrq.svg",import.meta.url).href;export{r as default};

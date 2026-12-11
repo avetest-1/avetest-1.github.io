@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{uo as o}from"./tv2tfzOe.js";import{B as t,w as n}from"./C8gzw2uc.js";function r(o){const t=Number(o);return t>0?Math.min(t,100)/100:0}function s(){const t=o();return n(()=>r(t.audioSettings.audio.volume))}t();export{s as n,r as t};

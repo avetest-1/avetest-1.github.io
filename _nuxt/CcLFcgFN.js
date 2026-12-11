@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{n as t}from"./BwMfHhOp.js";import{B as e,Bt as a,w as n,wt as o}from"./C8gzw2uc.js";e(),o();var r=null;function m(t){return r??=document.createElement("canvas").getContext("2d"),r?(r.font=`500 13px ${getComputedStyle(document.body).fontFamily}`,r.measureText(t).width):9*t.length}function s(e,o){const{t:r}=t();return n(()=>{const t=Math.max(m(r("copyTrade")),m(r("copiedTrade"))),n=28+44*a(e)+50+t+4;return Math.max(Math.ceil(n),a(o))})}export{s as t};

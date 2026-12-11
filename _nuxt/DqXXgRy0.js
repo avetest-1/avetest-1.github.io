@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{C as e,b as r}from"./0DWL0fJF.js";var n=e(()=>r("noReminderQuickBuy",!1)),a=e(()=>r("noReminderQuickSell",!1)),i=e(()=>r("noReminderCancelOrder",!1));export{n,a as r,i as t};

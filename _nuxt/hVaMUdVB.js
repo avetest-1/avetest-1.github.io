@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{B as s,G as o,_t as a}from"./C8gzw2uc.js";import{d as t,p as r}from"./xL4fL_ux.js";function f(s){const f=t();a(()=>r(f.locale),()=>{o(()=>{s()})})}s();export{f as t};

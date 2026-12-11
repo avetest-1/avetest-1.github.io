@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{B as a,O as s,Qt as e,at as t,bn as l,hn as r,j as o,tt as u}from"./C8gzw2uc.js";e(),a();var v={__name:"AveDataNumber",props:{value:{type:[String,Number],default:0},classZero:String},setup:a=>(e,v)=>a.value>0||a.value<0?(u(),s("span",{key:0,class:r({"text-[var(--up-color)]":a.value>0,"text-[var(--down-color)]":a.value<0})},[o(l(a.value>0?"+":"")+l(a.value<0?"-":""),1),t(e.$slots,"default")],2)):(u(),s("span",{key:1,class:r(a.classZero?a.classZero:"color-[--third-text]")},"0",2))};export{v as t};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{B as e,It as t,Nt as a,_t as n,wt as l}from"./C8gzw2uc.js";import{c as u}from"./0DWL0fJF.js";l(),e();function s(e,t){const l=u(),s=a(null),o=t||3e5;n(l,t=>{if("hidden"===t&&(s.value=Date.now()),"visible"===t){if(null===s.value)return;Date.now()-s.value>o&&e()}})}function o(e=3e5){const a=u(),l=t(!1);let s=null;return n(a,t=>{s&&(clearTimeout(s),s=null),"hidden"!==t?l.value=!1:s=setTimeout(()=>{l.value=!0},e)}),{paused:l}}export{o as n,s as t};
