@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$n as e,b as t,k as n,mt as r,xt as i}from"./BE8L_o33.js";import{t as a}from"./BmP83cE4.js";var o=a(n({__name:`DexTag`,props:{kind:{}},setup(n){return(a,o)=>(r(),t(`span`,{class:e([`cc-dex-tag`,n.kind===`success`?`is-success`:`is-primary`])},[i(a.$slots,`default`,{},void 0,!0)],2))}}),[[`__scopeId`,`data-v-24b8b167`]]);export{o as t};

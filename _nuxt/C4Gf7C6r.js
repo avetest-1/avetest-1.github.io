@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as e}from"./BsJl4WD4.js";import{tt as t}from"./BE8L_o33.js";function n(){let n=e(`media-change-dialog-visible`,()=>!1),r=e(`media-change-dialog-mounted`,()=>!1),i=e(`media-change-dialog-token`,()=>``),a=e(`media-change-dialog-counts`,()=>null);async function o(e,o){e&&(r.value&&i.value!==e&&(n.value=!1,r.value=!1,await t()),i.value=e,a.value=o?{...o}:null,r.value||(r.value=!0,await t()),n.value=!0)}function s(){n.value=!1,r.value=!1}return{dialogVisible:n,dialogMounted:r,tokenId:i,counts:a,open:o,onDialogClosed:s}}export{n as t};

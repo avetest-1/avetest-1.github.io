@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as e}from"./DfA318p7.js";import{f as t}from"./CzOOKyTZ.js";import{g as n}from"./BE8L_o33.js";function r(){let r=e(),i=t(),a=n(()=>r.topbarVisible&&i.name!==`perp-id`),o=n(()=>a.value?32:0);return{headerHeight:60,footerHeight:36,topbarVisible:a,topbarHeight:o,chromeHeight:n(()=>96+o.value)}}export{r as t};

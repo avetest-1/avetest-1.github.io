@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e=Symbol(`NOT_JSON`);function t(t){if(typeof t!=`string`)try{return JSON.parse(t)}catch{return e}let n=0;for(;n<t.length;n++){let e=t.charCodeAt(n);if(e!==32&&e!==9&&e!==10&&e!==13)break}if(n===t.length)return e;let r=t.charCodeAt(n);if(!(r===123||r===91||r===34||r===45||r>=48&&r<=57||r===116||r===102||r===110))return e;try{return JSON.parse(t)}catch{return e}}function n(n,r){let i=t(n);return i===e?r:i}export{n as t};

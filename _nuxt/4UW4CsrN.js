@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import"./DZ1rUmCC.js";import{E as e,k as t,mt as n,qt as r,rr as i,v as a,y as o}from"./BE8L_o33.js";import{t as s}from"./B9jZF_4-.js";import{t as c}from"./BmP83cE4.js";var l=Object.assign(c(t({__name:`walletKindTag`,props:{genSource:{}},setup(t){return(c,l)=>t.genSource===1||t.genSource===2?(n(),a(s,{key:0,type:`primary`,class:`wallet-kind-tag`},{default:r(()=>[e(i(t.genSource===2?c.$t(`walletTagPrivateKey`):c.$t(`walletTagMnemonic`)),1)]),_:1})):o(``,!0)}}),[[`__scopeId`,`data-v-c9b72a12`]]),{__name:`WalletKindTag`});export{l as t};

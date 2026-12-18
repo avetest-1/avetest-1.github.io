@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e=`wss://api.hyperliquid.xyz/ws`,t=`wss://api.hyperliquid.xyz/ws`,n={ALL_MIDS:`allMids`,L2_BOOK:`l2Book`,L2:`l2`,CANDLE:`candle`,TRADES:`trades`,BBO:`bbo`,ACTIVE_ASSET_CTX:`activeAssetCtx`,ALL_DEXS_ASSET_CTXS:`allDexsAssetCtxs`},r={KLINE:564},i=`tv_resolution_hl`;export{e as a,n as i,i as n,t as r,r as t};

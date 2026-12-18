@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{o as e}from"./BfHcjZMh.js";function t(t){let{$api:n}=e();return n(`/v1api/v3/stats/rugpullrate`,{method:`get`,query:{token_id:t}})}function n(t){let{$api:n}=e();return n(`/v2api/token_info/v1/token/dev`,{method:`get`,query:{token_id:t?.token_id||``,address_id:t?.address_id||``,pageNO:t.pageNO,pageSize:t.pageSize,sort:t.sort,sort_dir:t.sort&&t.sort_dir}})}export{t as n,n as t};

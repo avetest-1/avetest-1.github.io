@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{xn as e}from"./BE8L_o33.js";var t=e(null),n=[],r=!1,i=200;function a(){if(r)return;let e=n.shift();e&&(t.value=e)}function o(e){return new Promise(r=>{n.push({...e,resolve:r}),t.value||a()})}function s(e,n){let o=t.value;o&&o===e&&(t.value=null,r=!0,o.resolve(n),setTimeout(()=>{r=!1,a()},i))}function c(){let e=[t.value,...n.splice(0)].filter(Boolean);t.value=null,e.forEach(e=>e.resolve(`abort`))}export{t as i,s as n,o as r,c as t};

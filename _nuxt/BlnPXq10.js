@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+function e(e){let t=e;if(!t)return!1;let n=t.tagName;return n===`INPUT`||n===`TEXTAREA`||n===`SELECT`||t.isContentEditable}function t(e){if(typeof e!=`string`)return null;if(e===`Space`)return`space`;let t=e.match(/^Digit(\d)$/)?.[1];if(t)return t;let n=e.match(/^Key([A-Z])$/)?.[1];return n?n.toLowerCase():null}function n(e,n){return!!n&&t(e.code)===n.toLowerCase()}function r(e,t){return t?.findIndex(t=>n(e,t))??-1}function i(e){return e?e.toLowerCase()===`space`?`Space`:e.toUpperCase():``}export{r as a,n as i,i as n,e as r,t};

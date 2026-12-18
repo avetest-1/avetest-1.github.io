@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import"./Cu_xJmJ7.js";import{t as e}from"./CE8ocuSL.js";function t(e){return e?[e.symbol,e.name].filter((e,t,n)=>e&&n.indexOf(e)===t).join(` | `):``}async function n(n,r){let i=t(n);if(!i)return;let a=!1;try{await navigator.clipboard.writeText(i),a=!0}catch{let e=document.createElement(`textarea`);e.readOnly=!0,e.style.position=`absolute`,e.style.left=`-9999px`,e.value=i,document.body.appendChild(e),e.select(),a=document.execCommand(`copy`),document.body.removeChild(e)}a&&e({type:`success`,message:r,plain:!0})}export{n as t};

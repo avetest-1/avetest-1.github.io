@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Ht as e,vn as t,xn as n}from"./BE8L_o33.js";import{c as r}from"./B4JtqGQp.js";var i=3e5;function a(n,i){let a=r(),o=t(null),s=i||3e5;e(a,e=>{if(e===`hidden`&&(o.value=Date.now()),e===`visible`){if(o.value===null)return;Date.now()-o.value>s&&n()}})}function o(t=i){let a=r(),o=n(!1),s=null;return e(a,e=>{s&&=(clearTimeout(s),null),e===`hidden`?s=setTimeout(()=>{o.value=!0},t):o.value=!1}),{paused:o}}export{o as n,a as t};

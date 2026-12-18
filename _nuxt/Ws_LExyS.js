@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{mt as e,v as t}from"./BE8L_o33.js";import{t as n}from"./BgOgIi5U.js";import{t as r}from"./BmP83cE4.js";var i={};function a(r,i){return e(),t(n,{name:`custom:select-down`,class:`text-6px`})}var o=Object.assign(r(i,[[`render`,a]]),{__name:`SuffixIcon`});export{o as t};

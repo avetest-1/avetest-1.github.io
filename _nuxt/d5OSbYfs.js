@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{o as e}from"./BfHcjZMh.js";function t(){let{$api:t}=e();return t(`/v2api/token/v1/stock/config`,{method:`get`})}function n(t){let{$api:n}=e();return n(`/v2api/token/v1/stock/list`,{method:`get`,query:t})}function r(){let{$api:t}=e();return t(`/v2api/token/v1/stock/market_status`,{method:`get`})}export{n,r,t};

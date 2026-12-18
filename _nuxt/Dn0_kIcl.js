@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Ht as e,ct as t,tt as n,xn as r}from"./BE8L_o33.js";function i(i){let a=r(),o=()=>{let e=i();a.value=typeof e==`string`?document.querySelector(e)??void 0:e};return t(o),e(i,()=>n(o)),a}export{i as t};

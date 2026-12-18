@@ -1,0 +1,1 @@
+var e=`data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='16'%20height='16'%20fill='none'%20viewBox='0%200%2016%2016'%3e%3cg%3e%3cpath%20d='M0.8%203.2H9.2M0.8%208H6.8M0.8%2012.8H4.4M12.8%202V14M15.2%2011.6L12.8%2014L10.4%2011.6'%20stroke-width='1.44'%20stroke-linecap='round'%20stroke='currentColor'/%3e%3c/g%3e%3c/svg%3e`;export{e as default};

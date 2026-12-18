@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$n as e,E as t,b as n,mt as r,rr as i,xt as a}from"./BE8L_o33.js";var o={__name:`AveDataNumber`,props:{value:{type:[String,Number],default:0},classZero:String},setup(o){return(s,c)=>o.value>0||o.value<0?(r(),n(`span`,{key:0,class:e({"text-[var(--up-color)]":o.value>0,"text-[var(--down-color)]":o.value<0})},[t(i(o.value>0?`+`:``)+i(o.value<0?`-`:``),1),a(s.$slots,`default`)],2)):(r(),n(`span`,{key:1,class:e(o.classZero?o.classZero:`color-[--third-text]`)},`0`,2))}};export{o as t};

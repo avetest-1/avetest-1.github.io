@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{r as e}from"./Cu_xJmJ7.js";import{a as t,i as n,n as r}from"./BinOBsB7.js";var i=e({evm_utils:()=>a}),a={formatUnits:(...e)=>Number(e?.[1])?r(...e):e?.[0]||0,parseUnits:(...e)=>{let r=Number(e?.[1]);if(!r)return t.fromString(String(e?.[0]??`0`)).value;let i=String(e?.[0]??``);return n(i,r)}};export{a as n,i as t};

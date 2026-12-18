@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{o as e}from"./BfHcjZMh.js";function t(){let{$api:t}=e();return t(`/v2api/settings/v1/preferences`,{method:`get`})}function n(t){let{$api:n}=e();return n(`/v2api/settings/v1/preferences/update`,{method:`post`,body:t})}export{n,t};

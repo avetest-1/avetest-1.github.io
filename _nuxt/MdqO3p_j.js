@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{b as e}from"./B4JtqGQp.js";var t=(e,t)=>`${e}:${t}`.toLowerCase(),n=e(`signalMutedTokens`,[]);function r(e,r){if(!e||!r)return!1;let i=t(e,r);return n.value.some(e=>t(e.chain,e.address)===i)}function i(){function e(e){r(e.chain,e.address)||(n.value=[{...e,at:Date.now()},...n.value])}function i(e,r){let i=t(e,r);n.value=n.value.filter(e=>t(e.chain,e.address)!==i)}return{list:n,mute:e,unmute:i,isMuted:r}}export{i as n,r as t};

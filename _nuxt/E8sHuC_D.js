@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{o as e}from"./BfHcjZMh.js";import{x as t}from"./BnD5WECy.js";function n(t){let{$api:n}=e();return n(`/v2api/smart_wallet/v1/top10`,{method:`get`,query:t})}function r(n){let r=n.query;t[r]&&(r=t[r]);let i={keyword:r,self_address:n.self_address?n.self_address:void 0,...n,with_risk_tag:1,sort:n.sort||`recommend`};Reflect.deleteProperty(i,`query`);let{$api:a}=e();return a(`/v2api/token/v1/query`,{method:`get`,query:i})}export{r as n,n as t};

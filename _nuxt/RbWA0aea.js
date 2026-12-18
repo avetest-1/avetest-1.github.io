@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as e}from"./BXHZriGm.js";function t({address:t,chain:n}){return!t||!n?``:e().getRemarkByAddress({address:t,chain:n})}function n({address:t,chain:n}){return!t||!n?``:e().getRemarkColorByAddress({address:t,chain:n})}function r({address:e,chain:t}){return n({address:e,chain:t})||`var(--remark-color)`}function i({address:t,chain:n}){return!t||!n?``:e().getRemarkEmojiByAddress({address:t,chain:n})}export{r as i,n,i as r,t};

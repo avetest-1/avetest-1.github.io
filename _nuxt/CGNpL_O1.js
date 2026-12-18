@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{g as e}from"./BE8L_o33.js";import{C as t,h as n}from"./B4JtqGQp.js";var r={small:{height:`20px`,fontSize:`12px`},normal:{height:`24px`,fontSize:`12px`},large:{height:`28px`,fontSize:`12px`},huge:{height:`32px`,fontSize:`12px`}},i=`normal`,a=t(()=>{let t=n(`dialogSearchQuickBuySize`,i),a=n(`dialogSearchShortcutKey`,`/`),o=e(()=>r[t.value]||r.normal);function s(){t.value=i,a.value=`/`}return{quickBuySize:t,shortcutKey:a,quickBuyStyle:o,reset:s}});export{a as n,r as t};

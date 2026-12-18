@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{c as e,t,u as n}from"./CSASCJ-Q.js";function r(e){if(e==null||e===``)return`—`;let t=Number(e);return Number.isFinite(t)?t===0?`0%`:n(t*100):`—`}function i(t){return e(Number(t),{round:!0})}function a(e){if(e==null||e===``)return``;let n=Number(e);if(!Number.isFinite(n))return``;let r=t(Math.abs(n));return r?(n>0?`+`:n<0?`-`:``)+`$`+r:``}export{a as n,r,i as t};

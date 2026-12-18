@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e=new Set;function t(){if(typeof document>`u`)return;let t=document.getElementById(`tv_chart_container_l`);t&&(t.style.pointerEvents=e.size?`none`:``)}function n(n){e.add(n),t()}function r(n){e.delete(n),t()}function i(){e.clear(),t()}export{i as n,r,n as t};

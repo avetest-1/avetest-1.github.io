@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{L as e,g as t}from"./BE8L_o33.js";import{W as n,f as r}from"./CvTrxfC2.js";var i=[`class`,`style`],a=/^on[A-Z]/,o=(o={})=>{let{excludeListeners:s=!1,excludeKeys:c}=o,l=t(()=>(c?.value||[]).concat(i)),u=e();return u?t(()=>n(Object.entries(u.proxy?.$attrs).filter(([e])=>!l.value.includes(e)&&!(s&&a.test(e))))):(r(`use-attrs`,`getCurrentInstance() returned null. useAttrs() must be called at the top of a setup function`),t(()=>({})))};export{o as t};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{b as e}from"./CSASCJ-Q.js";var t=t=>{let n=new e(t??0);return n.isFinite()?n:new e(0)};function n(n){let r=t(n?.solRentUsd);if(r.lte(0))return new e(0);let i=t(n?.total);return r.gt(i)?i:r}function r(e){return t(e?.total).minus(n(e)).toFixed()}function i(e){let r=t(e?.ratio),i=t(e?.total),a=n(e);return a.lte(0)||i.lte(0)?r.toFixed():r.times(i.minus(a)).div(i).toFixed()}export{r as n,i as t};

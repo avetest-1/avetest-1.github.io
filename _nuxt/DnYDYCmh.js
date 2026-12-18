@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Us as e}from"./DEG762i8.js";import{On as t,b as n,k as r,mt as i,xt as a}from"./BE8L_o33.js";import{t as o}from"./CPtttPjc.js";import{t as s}from"./BSd2B4-7.js";var c={class:`flex items-center justify-center flex-col`},l={key:0,src:o,alt:``},u={key:1,src:s,alt:``},d=Object.assign(r({__name:`aveEmpty`,setup(r){let o=e();return(e,r)=>(i(),n(`div`,c,[t(o).isDark?(i(),n(`img`,l)):(i(),n(`img`,u)),a(e.$slots,`default`)]))}}),{__name:`AveEmpty`});export{d as t};

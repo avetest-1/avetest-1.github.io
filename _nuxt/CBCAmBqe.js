@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{r as e}from"./Cu_xJmJ7.js";import{o as t}from"./DBytNnl9.js";var n=e({abiToJson:()=>r});function r(e){let n=new t(e),r=JSON.parse(n.formatJson());return r.forEach(e=>{e.type===`function`&&!e.stateMutability&&(e.stateMutability=`nonpayable`)}),r}export{n,r as t};

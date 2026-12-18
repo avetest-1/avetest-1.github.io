@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{D as e,b as t,k as n,mt as r}from"./BE8L_o33.js";import{t as i}from"./CtFDJSb2.js";var a={class:`float-panel bg-[--float-panel-bg] w-100% h-100% relative overflow-hidden border-1px border-solid border-[--float-panel-border] rounded-8px flex flex-col`},o=n({__name:`pumpContent`,props:{scrollHeight:{}},setup(n){return(o,s)=>(r(),t(`div`,a,[e(i,{variant:`float`,"scroll-height":n.scrollHeight,class:`flex-1 min-h-0`},null,8,[`scroll-height`])]))}});export{o as default};

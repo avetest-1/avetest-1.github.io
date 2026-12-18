@@ -1,0 +1,1 @@
+var e={legacy:!1,fallbackLocale:`en`};export{e as default};

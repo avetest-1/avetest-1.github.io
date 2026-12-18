@@ -1,0 +1,1 @@
+var e={width:16,height:16,body:`<g fill="none"><path stroke="currentColor" stroke-linecap="round" stroke-width="1.44" d="M.8 3.2h8.4M.8 8h6m-6 4.8h3.6M12.8 2v12m2.4-2.4L12.8 14l-2.4-2.4"/></g>`};export{e as default};

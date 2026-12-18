@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{it as e,nt as t,ot as n}from"./BE8L_o33.js";import{Y as r}from"./DEG762i8.js";import{r as i}from"./CMHUNUF0.js";var a=new Map;function o(o,s={}){let{cls:c,globalCls:l}=i[o],u=s.global&&l?[c,l]:[c],d=!1,f=e=>{if(d===e)return;d=e;let t=document.documentElement.classList,n=!1;for(let r of u){let i=(a.get(r)||0)+(e?1:-1);a.set(r,i),t.contains(r)!==i>0&&(t.toggle(r,i>0),n=!0)}n&&r()};f(!0),t(()=>f(!0)),n(()=>f(!1)),e(()=>f(!1))}export{o as t};

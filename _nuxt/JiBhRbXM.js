@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Li as e,Mi as t,X as n,Xt as r,hr as i}from"./DEG762i8.js";function a(e){let t=r(),n=i().walletsForChain(e);return t.evmAddress&&(!n.length||n.includes(t.evmAddress))?t.evmAddress:n[0]||t.evmAddress||``}function o(e){let t=r(),n=a(e);return(t.walletList?.find?.(e=>e.evmAddress===n))?.addresses?.find?.(t=>t?.chain===e)?.address||t.userInfo?.addresses?.find?.(t=>t?.chain===e)?.address||``}function s(i,a){return a&&r().walletList?.find?.(r=>e(t(i,r?.addresses)?.address,a,i)||n(i)&&e(r?.evmAddress,a,i))?.name||``}export{o as n,a as r,s as t};

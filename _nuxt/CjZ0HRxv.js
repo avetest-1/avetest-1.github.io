@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{D as e,S as t,w as n,y as r}from"./rXkj6GqX.js";function i(i,a,o){if(!e(o))return!1;var s=typeof a;return(s==`number`?r(o)&&n(a,o.length):s==`string`&&a in o)?t(o[a],i):!1}export{i as t};

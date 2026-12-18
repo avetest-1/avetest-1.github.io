@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{b as e}from"./CSASCJ-Q.js";function t(t,n,r){let i=new e(t||0),a=e.min(new e(n||0),100);if(i.lte(0)||!a.gt(0))return``;let o=i.times(a).div(100).dp(r,e.ROUND_DOWN);return o.gt(0)?o.toFixed():``}function n(t,n){let r=new e(t||0),i=new e(n||0);return r.lte(0)||i.lte(0)||!i.isFinite()?``:i.div(r).times(100).dp(2,e.ROUND_DOWN).toFixed()}function r(t,n){let r=t.reduce((e,t)=>e.plus(t),new e(0));return!r.gt(0)||!n.gt(0)?t.map(()=>new e(0)):n.gte(r)?t:t.map(t=>t.times(n).div(r).integerValue(e.ROUND_DOWN))}export{n,r,t};
